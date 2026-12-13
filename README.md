@@ -45,7 +45,7 @@ This environment simulates a small corporate network using a Windows Server Doma
 
 The Domain Controller was configured with both Internet-ing adapter and an internal LAN adapter to provide network connectivity while supporting domain services for client systems.
 
-<!-- Add screenshot -->
+![Network Configuration](screenshots/1-srv-dc01-network-config.png)
 
 ---
 
@@ -53,19 +53,19 @@ The Domain Controller was configured with both Internet-ing adapter and an inter
 
 The Active Directory Domain Services (AD DS) role was installed on SRV-DC01 using Server Manager.
 
-<!-- Add screenshot -->
+![Active Directory Domain Services](screenshots/2-add-ad-ds.png)
 
 ## Domain Controller Promotion
 
 After installing AD DS, the server was promoted to a Domain Controller and configured to host the new Active Directory forest.
 
-<!-- Add a screenshot -->
+![Domain Controller](screenshots/3-domain-promotion.png)
 
 ## Active Directory Domain Creation
 
 A new Active Directory domain named **corp.local** was created successfully. The Domain Controller became responsible for directory services, authentication, and DNS integration.
 
-<!-- Add a Screenshot -->
+![Active Directory Domain Creation](screenshots/4-active-directory-domain-created.png)
 
 ## DNS Configuration and Validation
 
@@ -76,7 +76,7 @@ Name resolution was verified using:
 nslookup srv-dc01.corp.local
 ``` 
 
-<!-- Add a screenshot -->
+![DNS Configuration and Validation](screenshots/5-nslookup-srv-dc01.png)
 
 ## Organizational Units and User Management
 
@@ -91,7 +91,7 @@ To simulate a business environment, Organizational Units (OUs) were created to s
 
 Several user accounts were created to represent employees within different departments.
 
-<!-- add screenshot -->
+![All users](screenshots/6-all-users.png)
 
 ---
 
@@ -106,7 +106,7 @@ Global Security Groups were created to simulate departmental access control and 
 - Finance_Users
 - Sales_Users
 
-<!-- Add screenshot -->
+![Security Groups](screenshots/7-security-groups.png)
 
 ---
 
@@ -121,13 +121,13 @@ Users were assigned to appropriate security groups to simulate enterprise access
 - John Smith
 - James Brown
 
-<!-- add a screenshot -->
+![IT Admins](screenshots/8-it-admins.png)
 
 ## Joining a Workstation to the Domain
 
 The Windows workstation (WS-01) was successfully joined to the **corp.local** domain, validating communication between the client, DNS server, and Domain Controller.
 
-<!-- add screenshot -->
+![Workstation Joined Domain](screenshots/9-domain-joined.png)
 
 ## Active Directory Authentication Verification
 
@@ -139,4 +139,4 @@ whoami
 corp\jsmith
 ```
 
-<!-- add screenshot -->
+![Domain User Login](screenshots/10-domain-user-login.png)
