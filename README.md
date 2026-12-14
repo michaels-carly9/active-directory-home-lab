@@ -185,3 +185,5 @@ Throughout this project, I gained practical experience deploying and administeri
 - Windows 11
 - Command Prompt
 - Active Directory Users and Computers
+- Visual Studio Code
+- GitHub
