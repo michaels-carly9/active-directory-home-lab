@@ -140,3 +140,48 @@ corp\jsmith
 ```
 
 ![Domain User Login](screenshots/10-domain-user-login.png)
+
+---
+
+## Skills Demonstrated
+
+### Windows Administration
+
+- Windows Server Administration
+- Active Directory Domain Services (AD DS)
+- Domain Controller Deployment
+- DNS Administration
+
+### Identity and Access Management
+
+- User Provisioning
+- Organizational Unit Management
+- Security Group Management
+- Role-Based Access Control (RBAC)
+
+### Endpoint Management
+
+- Domain Joining Workstations
+- Active Directory Authentication
+- Computer Object Administration
+
+### Virtualization
+
+- Oracle VirtualBox
+- Enterprise Lab Deployment
+
+---
+
+## Lessons Learned
+
+Throughout this project, I gained practical experience deploying and administering a Windows Active Directory environment similar to those used in enterprise organizations. 
+
+## Technologies Used
+
+- Windows Server
+- Active Directory Domain Services (AD DS)
+- DNS
+- Oracle VirtualBox
+- Windows 11
+- Command Prompt
+- Active Directory Users and Computers
